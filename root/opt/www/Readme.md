@@ -1,4 +1,4 @@
-# Alpine Linux NGINX Web Server
+# Alpine Linux NGINX PHP Web Server
 ## Introduction
 This content ist provided by a Alpine Linux nginx web server (docker) from the Hacking-Lab CTF system. 
 

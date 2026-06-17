@@ -11,16 +11,17 @@ mkdir -p \
 	/var/tmp/nginx
 
 # copy config files
-[[ ! -f /config/nginx/nginx.conf ]] && \
+if [[ ! -f /config/nginx/nginx.conf ]]; then
 	echo "copy /defaults/nginx.conf to /config/nginx/nginx.conf"
 	cp /defaults/nginx.conf /config/nginx/nginx.conf
 	ls -al /config/nginx/
-        sed -i -e "s/HL_USER_USERNAME/$HL_USER_USERNAME/g" /config/nginx/nginx.conf
-[[ ! -f /config/nginx/site-confs/default ]] && \
+	sed -i -e "s/HL_USER_USERNAME/$HL_USER_USERNAME/g" /config/nginx/nginx.conf
+fi
+if [[ ! -f /config/nginx/site-confs/default ]]; then
 	echo "copy /defaults/default to /config/nginx/site-confs/default"
 	cp /defaults/default /config/nginx/site-confs/default
 	ls -al /config/nginx/site-confs/
-        sed -i -e "s/HL_USER_USERNAME/$HL_USER_USERNAME/g" /config/nginx/nginx.conf
+fi
 
 # permissions
 chown -R $HL_USER_USERNAME:$HL_USER_USERNAME \
