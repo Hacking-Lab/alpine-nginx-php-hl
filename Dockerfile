@@ -7,7 +7,6 @@ ADD root /
 RUN apk add --no-cache --update nginx \
         vim \
         curl \
-        nginx \
         expect \
         openssl \
         shadow \
@@ -34,5 +33,4 @@ RUN apk add --no-cache --update nginx \
 
 # Expose the ports for nginx
 EXPOSE 80
-
 

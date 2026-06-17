@@ -1,0 +1,218 @@
+:root {
+  color-scheme: light;
+  --page-bg: #f5f7f8;
+  --text: #1f2933;
+  --muted: #586574;
+  --panel: #ffffff;
+  --line: #d8dee5;
+  --header: #424242;
+  --accent: #c62828;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 200px;
+  max-width: 980px;
+  margin: 56px auto 0 auto;
+  padding: 45px;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  line-height: 42px;
+  background-color: var(--header);
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  z-index: 10;
+}
+
+nav {
+  margin: 0 0 28px 0;
+  font-size: 14px;
+}
+
+a { color: var(--accent); }
+
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.lede {
+  margin: 0 0 28px 0;
+  color: var(--muted);
+}
+
+.panel,
+.phpinfo {
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.panel {
+  overflow-x: auto;
+}
+
+.phpinfo {
+  overflow-x: auto;
+  padding: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #eef2f5;
+  color: #26323f;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+tr:last-child td { border-bottom: 0; }
+
+code {
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+}
+
+.phpinfo .center {
+  text-align: left;
+}
+
+.phpinfo table {
+  width: 100%;
+  margin: 0 0 18px 0;
+  border-collapse: collapse;
+  box-shadow: none;
+}
+
+.phpinfo td,
+.phpinfo th {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+  vertical-align: top;
+}
+
+.phpinfo .h,
+.phpinfo th {
+  background: var(--header);
+  color: white;
+}
+
+.phpinfo .e {
+  width: 28%;
+  background: #eef2f5;
+  color: #26323f;
+  font-weight: 700;
+}
+
+.phpinfo .v {
+  background: white;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.phpinfo h1,
+.phpinfo h2 {
+  margin: 18px 0 10px 0;
+  color: var(--text);
+}
+
+.phpinfo img {
+  display: none;
+}
+
+#forkongithub a {
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  font-family: arial, sans-serif;
+  text-align: center;
+  font-weight: bold;
+  padding: 5px 40px;
+  font-size: 1rem;
+  line-height: 2rem;
+  position: relative;
+  transition: 0.5s;
+}
+
+#forkongithub a:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+#forkongithub a::before,
+#forkongithub a::after {
+  content: "";
+  width: 100%;
+  display: block;
+  position: absolute;
+  top: 1px;
+  left: 0;
+  height: 1px;
+  background: #fff;
+}
+
+#forkongithub a::after {
+  bottom: 1px;
+  top: auto;
+}
+
+@media screen and (min-width: 800px) {
+  #forkongithub {
+    position: fixed;
+    display: block;
+    top: 0;
+    right: 0;
+    width: 200px;
+    overflow: hidden;
+    height: 200px;
+    z-index: 9999;
+  }
+
+  #forkongithub a {
+    width: 200px;
+    position: absolute;
+    top: 60px;
+    right: -60px;
+    transform: rotate(45deg);
+    box-shadow: 4px 4px 10px rgba(255, 77, 2, 0.947);
+  }
+}
+
+@media (max-width: 767px) {
+  body { padding: 20px 15px; }
+  header { font-size: 15px; }
+  h1 { font-size: 26px; }
+  th,
+  td { padding: 10px; }
+  .phpinfo { padding: 10px; }
+  .phpinfo td,
+  .phpinfo th { padding: 7px; }
+}
