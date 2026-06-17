@@ -53,6 +53,65 @@ h1 {
   color: var(--muted);
 }
 
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0 0 24px 0;
+}
+
+.home-tool {
+  display: block;
+  min-height: 118px;
+  padding: 18px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.home-tool:hover {
+  border-color: var(--accent);
+}
+
+.home-tool strong {
+  display: block;
+  margin: 0 0 8px 0;
+  font-size: 20px;
+}
+
+.home-tool span {
+  display: block;
+  color: var(--muted);
+}
+
+.home-details {
+  padding: 18px;
+}
+
+.home-details dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 24px;
+  margin: 0;
+}
+
+.home-details div {
+  min-width: 0;
+}
+
+.home-details dt {
+  margin: 0 0 4px 0;
+  color: var(--muted);
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.home-details dd {
+  margin: 0;
+}
+
 .panel,
 .phpinfo {
   overflow: hidden;
@@ -210,6 +269,8 @@ code {
   body { padding: 20px 15px; }
   header { font-size: 15px; }
   h1 { font-size: 26px; }
+  .home-grid,
+  .home-details dl { grid-template-columns: 1fr; }
   th,
   td { padding: 10px; }
   .phpinfo { padding: 10px; }

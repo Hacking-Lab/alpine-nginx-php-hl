@@ -1,27 +1,54 @@
 <!doctype html>
-<html lang="">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Edit your site info here -->
     <meta name="description" content="Alpine Linux NGINX PHP Web Server">
     <title>Alpine Linux NGINX PHP Web Server</title>
-
-    <script src="https://cdn.jsdelivr.net/npm/@webcomponents/webcomponentsjs@2/webcomponents-loader.min.js"></script>
-    <script type="module" src="https://cdn.jsdelivr.net/gh/zerodevx/zero-md@1/src/zero-md.min.js"></script>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
+    <header>Alpine Linux NGINX PHP Web Server</header>
 
-    <!-- Edit your Markdown URL file location here -->
-    <zero-md src="Readme.md"></zero-md>
+    <main>
+      <h1>Alpine Linux NGINX PHP Web Server</h1>
+      <p class="lede">This content is provided by an Alpine Linux nginx web server from the Hacking-Lab CTF system.</p>
 
-    <!-- Edit your header title here -->
-    <header class="header">Alpine Linux NGINX PHP Web Server</header>
+      <section class="home-grid" aria-label="Server tools">
+        <a class="home-tool" href="printheaders.php">
+          <strong>Print Headers</strong>
+          <span>Inspect the HTTP headers sent by your browser or HTTP client.</span>
+        </a>
 
-    <!-- Edit your Github ribbon here (https://github.com/blog/273-github-ribbons) -->
+        <a class="home-tool" href="phpinfo.php">
+          <strong>PHP Info</strong>
+          <span>View the PHP runtime configuration and loaded modules.</span>
+        </a>
+      </section>
+
+      <section class="panel home-details" aria-label="Server details">
+        <dl>
+          <div>
+            <dt>Document Root</dt>
+            <dd><code>/opt/www</code></dd>
+          </div>
+          <div>
+            <dt>PHP Support</dt>
+            <dd>enabled</dd>
+          </div>
+          <div>
+            <dt>NGINX Configuration</dt>
+            <dd><code>/config/nginx/nginx.conf</code></dd>
+          </div>
+          <div>
+            <dt>Base Image</dt>
+            <dd><code>hackinglab/alpine-base-hl</code></dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
     <span id="forkongithub"><a href="https://github.com/Hacking-Lab/alpine-nginx-php-hl">Fork me on GitHub</a></span>
   </body>
 </html>
