@@ -4,28 +4,29 @@ LABEL maintainer="Ivan Buetler <ivan.buetler@hacking-lab.com>"
 # Add the files
 ADD root /
 
-RUN apk add --no-cache --update nginx \
+RUN apk upgrade --no-cache && \
+    apk add --no-cache nginx \
         vim \
         curl \
         expect \
         openssl \
         shadow \
-        php83-common \
-        php83-cli \
-        php83-phar \
-        php83 \
-        php83-fileinfo \
-        php83-fpm \
-        php83-json \
-        php83-mbstring \
-        php83-openssl \
-        php83-session \
-        php83-simplexml \
-        php83-xml \
-        php83-xmlwriter \
-        php83-zlib \
-        php83-ldap \
-        php83-zip && \
+        php85-common \
+        php85-cli \
+        php85-phar \
+        php85 \
+        php85-fileinfo \
+        php85-fpm \
+        php85-json \
+        php85-mbstring \
+        php85-openssl \
+        php85-session \
+        php85-simplexml \
+        php85-xml \
+        php85-xmlwriter \
+        php85-zlib \
+        php85-ldap \
+        php85-zip && \
 	rm -rf /var/cache/apk/* && \
 	chown -R nginx:www-data /var/lib/nginx && \
 	chown -R nginx:www-data /opt/www
