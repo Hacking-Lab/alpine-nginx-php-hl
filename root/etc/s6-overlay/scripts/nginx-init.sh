@@ -24,9 +24,8 @@ if [[ ! -f /config/nginx/site-confs/default ]]; then
 fi
 
 # permissions
-chown -R $HL_USER_USERNAME:$HL_USER_USERNAME \
+chown -R "$HL_USER_USERNAME:$HL_USER_GROUPNAME" \
 	/config \
-	/run \
 	/var/lib/nginx \
 	/var/tmp/nginx 
 chmod -R g+w \
@@ -34,4 +33,4 @@ chmod -R g+w \
 chmod -R 644 /etc/logrotate.d
 
 # permissions /opt/www
-chown -R $HL_USER_USERNAME:$HL_USER_USERNAME /opt/www
+chown -R "$HL_USER_USERNAME:$HL_USER_GROUPNAME" /opt/www

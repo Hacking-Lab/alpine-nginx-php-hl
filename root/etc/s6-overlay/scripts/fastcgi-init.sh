@@ -1,9 +1,11 @@
 #!/command/with-contenv bash
 
 # copy config
-[[ ! -e /config/www/config.php ]] && \
+if [[ ! -e /config/www/config.php ]]; then
 	cp /defaults/config.php /config/www/config.php
+fi
 
 # copy fastcgi_params
-[[ ! -e /config/nginx/fastcgi_params ]] && \
-        cp /defaults/fastcgi_params /config/nginx/fastcgi_params
+if [[ ! -e /config/nginx/fastcgi_params ]]; then
+	cp /defaults/fastcgi_params /config/nginx/fastcgi_params
+fi
